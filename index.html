@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorting Algo</title>
+    <link rel="icon" href="assets/favicon.ico" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+   <div class="siteWrapper">
+     
+    <nav>
+      <div class="content">
+        <div class="left" id="home">
+          <!-- method 1: so image will also be the part of clickable link -->
+          <!-- <a href="#" class="title"> 
+                    <img src="assets\loss.png" alt="">Sorting Algos
+                </a> -->
+
+          <!-- method 2: image treated differently, not link attached -->
+          <img src="assets\loss.png" alt="" />
+          <a href="#" class="title">Sorting Algos</a>
+        </div>
+
+        <div class="mid">
+          <p class="greet visiblity">Welcome!</p>
+        </div>
+
+        <div class="right">
+          <button class="smallBtn helpBtn" >Guide<img id="helpImg" src="assets/down.png" alt="" /></button>
+          <span><img id="helpIcon" src="assets/help (1).png" alt=""></span>
+          <div class="helpBox hidden" id="helpBox">
+            <p>1. Enter numbers separated by commas.</p>
+            <p>2. Select a sorting algorithm from the dropdown.</p>
+            <p>3. Click "Begin" to see sorted output.</p>
+            <p>4. Click "Refresh" to start over.</p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="card">
+        <!-- <form> -->
+          <div class="inputSect">
+            <label for="array" class="numbers">Enter the numbers:</label>
+            <input type="text" id="array" placeholder="e.g. 2,3,4,1,5" required/>
+
+            <label for="algoType">Select a sorting algorithm:</label>
+            <select id="algoType" required>
+              <option value=""></option>
+              <option value="selection">Selection Sort</option>
+              <option value="bubble">Bubble Sort</option>
+              <option value="insertion">Insertion Sort</option>
+              <option value="merge">Merge Sort</option>
+              <option value="quick">Quick Sort</option>
+            </select>
+            <!-- Using this btnCenter as a wrapper div to center the button independently -->
+            <div class="btnCenter">
+              <button class="begin" id="sortBegin">Begin</button>
+            </div>
+          </div>
+        <!-- </form> -->
+
+        <div class="outputSect">
+          </div>
+          <div class="btnRight hidden">
+            <button class="smallBtn refreshBtnPosition" id="refresh">
+              Refresh
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="footerSect">
+        <p>&copy Muhammad Mubeen Anwar</p>
+      </div>
+    </footer>
+   </div>
+    <script src="script.js"></script>
+  </body>
+</html>

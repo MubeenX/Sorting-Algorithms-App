@@ -1,0 +1,249 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+:root {
+  --primary-color: #010e19;
+  --secondary-color: #021728;
+  --text-color: #ffffff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--primary-color);
+  position: relative;
+  min-height: 100vh;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 40px;
+}
+
+.content {
+  padding: 5px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.left {
+  display: flex;
+  margin-left: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.right {
+  margin-right: 20px;
+  position: relative;
+}
+
+.mid {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.card {
+  margin-top: 2%;
+  background-color: var(--secondary-color);
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  border-radius: 30px;
+  box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.683);
+  padding: 30px 15px;
+  min-height: 68vh;
+  border: 1px solid rgb(116, 116, 116);
+  position: relative;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.inputSect {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.outputSect {
+  display: flex;
+  flex-direction: column;
+}
+.pWrapper {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+  border-radius: 10px;
+  border: 1px solid white;
+  padding: 10px 15px;
+  min-height: 60px;
+}
+
+.btnCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btnRight {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+button {
+  color: rgb(63, 62, 62);
+  background-color: #d2dcf4;
+}
+.begin {
+  width: 30%;
+  height: 35px;
+  border-radius: 15px;
+  border: none;
+}
+a,
+p,
+label,
+.helpBtn {
+  color: var(--text-color);
+}
+
+input,
+select {
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(255, 255, 255);
+  padding: 0 15px;
+  margin-top: -15px;
+}
+.smallBtn {
+  height: 35px;
+  border-radius: 15px;
+  border: none;
+}
+
+.helpBtn {
+  width: 75px;
+  padding-right: 18px;
+  background-color: var(--primary-color);
+  font-size: 14px;
+}
+.helpBtn:hover {
+  background-color: #1c374e;
+}
+.refreshBtnPosition {
+  width: 30%;
+  position: relative;
+  bottom: -15px;
+}
+
+button:hover {
+  background-color: #e4eaef;
+  cursor: pointer;
+}
+
+select:hover {
+  cursor: text;
+}
+a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+.greet {
+  font-size: 17px;
+  font-weight: 450;
+}
+
+.left img {
+  height: 25px;
+  padding-right: 5px;
+}
+.left img:hover {
+  cursor: pointer;
+}
+
+footer p {
+  color: #4f5b78;
+  font-size: smaller;
+}
+
+.footerSect {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding-top: 20px;
+}
+
+.hidden{
+    opacity: 0;
+    transform: translateY(-5px);
+    pointer-events: none;
+  }
+
+#helpBox {
+  position: absolute;
+  top: 118%;
+  right: 0;
+  background-color: #394956;
+  padding: 10px 15px;
+  border-radius: 8px;
+  width: 250px;
+  z-index: 1;
+  transition: all 0.3s ease;
+ 
+
+  /* border: 1px solid #f0f0f0; */
+  /* box-shadow: 0px 0px 10px rgba(243, 242, 242, 0.717); */
+}
+
+
+button:focus,
+input:focus,
+select:focus {
+  outline: 2px solid #16a6db7d;
+  outline-offset: 2px;
+}
+
+#helpImg {
+  height: 15px;
+  /* did this intentionally to change the aspect ratio of he image */
+  width: 13px;
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
+#helpIcon{
+  filter: invert();
+  width: 14px;
+  /* height: 14px; */
+  display: none;
+
+}
+
+@media screen and (max-width:630px) {
+  .visiblity{
+    display: none;
+  }
+}
+
+@media screen and (max-width: 370px) {
+  #helpIcon{
+    display: inline;
+  }
+  .right .smallBtn{
+    display: none;
+  }
+}
+
+@media screen and (max-width: 310px) {
+ a{
+  font-size: 1.2rem;
+ }
+}
